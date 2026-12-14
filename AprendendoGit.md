@@ -13,13 +13,13 @@ selecionar o endereço do repositorio no github
 
 
 
-## Padrão de chamada Conventional Commits:
-## Prefixo	Utilização
-feat:	    Nova funcionalidade ou código
-fix:	    Correção de erro
-docs:	    Documentação
-chore:	    Manutenção e organização
-refactor:	Reorganização de código
+- ## Padrão de chamada Conventional Commits:
+- ## Prefixo	            Utilização
+- #### feat:	    Nova funcionalidade ou código
+- #### fix:	        Correção de erro
+- #### docs:	    Documentação
+- #### chore:	    Manutenção e organização
+- #### refactor:	Reorganização de código
 
 Exemplo de utilização no commit:
 na mensagem usar: "chore: adiciona arquivo gitignore"
@@ -29,3 +29,13 @@ Estudei e criei o gitignore que serve para determinados arquivos sempre serem ig
 
 
 para usar o pull voce deve ter algo que esta no repositorio e voce vai fazer upload para o novo pc. então com o projeto aberto dentro do vsCode voce usar o git pull no terminal e ele busca essa atualização no repositorio dentro do github e traz para a arvore dentro do vsCode
+
+### LISTA DE COMANDOS UTEIS
+- Comando Função
+- #### git status           Verifica o estado dos arquivos
+- #### git add	            Prepara alterações para commit
+- #### git commit	        Registra uma versão
+- #### git push	            Envia commits ao GitHub
+- #### git pull	            Busca atualizações do GitHub
+- #### git log --oneline	Exibe o histórico resumido
+- #### git show --stat	    Detalha o último commit
