@@ -28,3 +28,4 @@ pois chore é utilizado para questoes de organização e manutenção então se 
 Estudei e criei o gitignore que serve para determinados arquivos sempre serem ignorados em momentos de carregamento para o repositorio de forma automotica conforme determinado nesse documento
 
 
+para usar o pull voce deve ter algo que esta no repositorio e voce vai fazer upload para o novo pc. então com o projeto aberto dentro do vsCode voce usar o git pull no terminal e ele busca essa atualização no repositorio dentro do github e traz para a arvore dentro do vsCode
