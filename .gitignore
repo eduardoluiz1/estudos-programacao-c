@@ -1,0 +1,19 @@
+# Arquivos executáveis
+*.exe
+*.out
+*.o
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# Arquivos de backup
+*.bak
+*.old
+
+# Arquivos do sistema operacional
+Thumbs.db
+.DS_Store
+
+# Configurações locais do VS Code
+.vscode/
